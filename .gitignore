@@ -1,0 +1,51 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+backend/venv/
+backend/.venv/
+
+# Node
+frontend/node_modules/
+frontend/.npm/
+frontend/.pnpm-store/
+
+# Build artifacts
+frontend/dist/
+frontend/.vite/
+frontend/src-tauri/target/
+frontend/src-tauri/gen/
+
+# Runtime / logs
+*.log
+*.err
+logs/
+backend/logs/
+backend/runtime.log
+backend/runtime.err
+backend/tmp_runtime.log
+backend/tmp_runtime.err
+
+# Local data
+backend/database/
+backend/screenshots/
+screenshots/
+backend/browser_profiles/
+
+# Env / secrets
+.env
+backend/.env
+frontend/.env
+*.local
